@@ -41,8 +41,3 @@ def create_session(
         print(f"Error: {response.status_code}")
         return None
     return session_data["accessJwt"]
-
-
-def toto():
-    print("tata")
-    return "tata"
