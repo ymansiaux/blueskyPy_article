@@ -9,6 +9,10 @@ A few functions are provided to help you get started:
 - `load_sample_posts`: Load sample posts from the Bluesky api.
 - `plot_count_by_datetime`: Plot the count of posts by datetime.
 
+To be able to run functions making requests on the API you must set 2 environment variables:
+
+- BLUESKY_HANDLE: your bluesky username
+- BLUESKY_PASSWORD: your bluesky password
 
 ```python
 from blueskypy.bluesky_session import create_session
