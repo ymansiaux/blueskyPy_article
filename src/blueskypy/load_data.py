@@ -3,6 +3,7 @@
 import json
 from importlib.resources import files
 
+
 def load_sample_posts():
     """Load sample posts from the data directory."""
     data_file = files("blueskypy") / "data" / "sample_posts.json"

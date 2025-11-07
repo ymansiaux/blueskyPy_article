@@ -7,6 +7,7 @@ app = marimo.App(width="medium")
 @app.cell
 def _():
     import blueskypy
+
     return
 
 
@@ -14,6 +15,7 @@ def _():
 def _():
     from blueskypy.load_data import load_sample_posts
     from blueskypy.dataviz import plot_count_by_datetime
+
     return load_sample_posts, plot_count_by_datetime
 
 
