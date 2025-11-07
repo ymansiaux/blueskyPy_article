@@ -10,4 +10,4 @@ __pycache__/
 .env.test.local
 .env.production.local
 test.py
-notebook/qmd_for_dev.qmd
+/.quarto/
