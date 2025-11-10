@@ -34,4 +34,3 @@ from blueskypy.load_data import load_sample_posts
 from blueskypy.dataviz import plot_count_by_datetime
 posts = load_sample_posts()
 plot_count_by_datetime(posts)
-
